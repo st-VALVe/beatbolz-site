@@ -13,7 +13,6 @@ All art lives in `img/` and can be swapped file-for-file (keep the names, or edi
 |---|---|---|
 | Gameplay screenshot in the phone | `img/screen-gameplay.webp` (9:16) | `index.html`, `.phone` |
 | Singing characters in the moving band | `img/balls/<code>.webp` (transparent) | `data-balls` list in `index.html` |
-| Country streets | `img/streets/<name>.webp` (phone screenshot, 296x648) | `#streets` in `index.html` |
 | Link preview (Telegram, social) | `img/og.png` (1200x630) | `og:image` in every page head |
 | Favicon | `img/favicon.png` (192x192) | `<head>` |
 

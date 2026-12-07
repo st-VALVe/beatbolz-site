@@ -136,16 +136,6 @@ h2 { font: clamp(32px, 4.5vw, 46px)/1.05 var(--display); margin: 0 0 30px; text-
 .card h3 { font: 24px/1.15 var(--display); margin: 14px 0 8px; }
 .card p { margin: 0; color: var(--ink-soft); }
 
-.streets {
-  display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory;
-  padding: 6px 4px 22px;
-}
-.streets figure { margin: 0; flex: 0 0 min(240px, 62vw); scroll-snap-align: start; }
-.streets img {
-  width: 100%; aspect-ratio: 296 / 648; object-fit: cover;
-  border: 3px solid var(--ink); border-radius: 18px;
-}
-.streets figcaption { text-align: center; font: 20px/1 var(--display); margin-top: 10px; }
 
 .follow { text-align: center; }
 .follow p { max-width: 46ch; margin: 0 auto 28px; color: var(--ink-soft); }
