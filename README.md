@@ -15,7 +15,7 @@ All art lives in `img/` and can be swapped file-for-file (keep the names, or edi
 | Gameplay screenshot in the phone | `img/screen-gameplay.webp` (9:16) | `index.html`, `.phone` |
 | Singing characters in the moving band | `img/balls/<code>.webp` (transparent) | `data-balls` list in `index.html` |
 | Link preview (Telegram, social) | `img/og.png` (1200x630) | `og:image` in every page head |
-| Favicon | `img/favicon.png` (192x192) | `<head>` |
+| Favicon (from logo v6, transparent) | `favicon.ico` (16/32/48), `img/favicon-32.png`, `img/apple-touch-icon.png` (180, paper background) | `<head>` of every page |
 
 Art comes from the game repository (st-VALVe/AimDev). Font: Fredoka One (SIL Open Font License).
 
