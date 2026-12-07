@@ -35,6 +35,10 @@ body {
 }
 
 img { max-width: 100%; display: block; }
+
+/* Typography: even heading lines, no single-word last lines in text. */
+h1, h2, h3, .tagline, .tagline-sub { text-wrap: balance; }
+p, li { text-wrap: pretty; }
 a { color: var(--blue); }
 
 .wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
